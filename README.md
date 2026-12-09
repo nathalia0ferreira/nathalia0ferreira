@@ -9,6 +9,12 @@ Este perfil é meu diário de construção: projetos, experimentos e o que apren
 
 <br/>
 
+<p align="center">
+  <img src="./assets/nota.svg" alt="Nota de compras: projetos, ferramentas e números da Nathalia" width="420"/>
+</p>
+
+<br/>
+
 ### ✦ No que estou trabalhando
 
 - 🍻 **[Saideira](https://github.com/nathalia0ferreira/saideira)** — PDV para bares de eventos: vendas, caixa, estoque e comandas
