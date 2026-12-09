@@ -29,6 +29,7 @@ Este perfil é meu diário de construção: projetos, experimentos e o que apren
 
 <p>
   <a href="https://www.linkedin.com/in/nath%C3%A1lia-souza-15a1a2353/"><img src="https://img.shields.io/badge/LinkedIn-2A2A2A?style=for-the-badge&logo=linkedin&logoColor=A78DC0" alt="LinkedIn"/></a>
+  <a href="https://www.instagram.com/nathaliaemtech/"><img src="https://img.shields.io/badge/Instagram-2A2A2A?style=for-the-badge&logo=instagram&logoColor=A78DC0" alt="Instagram"/></a>
 </p>
 
 <br/>
