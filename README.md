@@ -25,15 +25,6 @@ Este perfil é meu diário de construção: projetos, experimentos e o que apren
 
 <br/>
 
-### ✦ Em números
-
-<p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=nathalia0ferreira&show_icons=true&hide_border=true&bg_color=2A2A2A&title_color=A78DC0&text_color=FEF4E8&icon_color=A78DC0&ring_color=A78DC0&locale=pt-br" alt="GitHub stats"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nathalia0ferreira&layout=compact&hide_border=true&bg_color=2A2A2A&title_color=A78DC0&text_color=FEF4E8&locale=pt-br" alt="Linguagens"/>
-</p>
-
-<br/>
-
 ### ✦ Vamos conversar
 
 <p>
