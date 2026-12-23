@@ -87,7 +87,7 @@ def linhas(s, hoje):
         kv("", "Ciclo, Lume Literário"),
         None,
         sec("Contato"),
-        kv("LinkedIn", "in/nathália-souza-15a1a2353"),
+        kv("LinkedIn", "in/nathalia-ferreira-souza"),
         kv("Instagram", "@nathaliaemtech"),
         None,
         sec("GitHub Stats"),
